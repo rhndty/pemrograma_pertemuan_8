@@ -1,0 +1,10 @@
+{
+    "appTitle": "Student Directory",
+    "detailTitle": "User Details",
+    "email": "Email",
+    "city": "City",
+    "languaage": "languaage",
+    "errorMessage": "failed to retrieve data",
+    "retry": "Try Again",
+    "noData": "No user data evailable"
+}
